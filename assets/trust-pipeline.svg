@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Simplified SmartNoma trust pipeline</title>
+  <desc id="desc">A six-stage pipeline moves from user context and approved evidence through bounded generation, deterministic controls, human review and approved release.</desc>
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0f172a"/><stop offset="1" stop-color="#14532d"/></linearGradient>
+    <marker id="a2" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#bef264"/></marker>
+  </defs>
+  <rect width="1200" height="675" rx="28" fill="url(#bg2)"/>
+  <text x="70" y="76" font-family="Inter,Segoe UI,sans-serif" font-size="34" font-weight="700" fill="#ffffff">Advice earns authority through controls</text>
+  <text x="70" y="113" font-family="Inter,Segoe UI,sans-serif" font-size="18" fill="#d1fae5">Simplified public view of the SmartNoma trust pipeline</text>
+
+  <g font-family="Inter,Segoe UI,sans-serif">
+    <g><rect x="70" y="184" width="160" height="174" rx="18" fill="#ffffff"/><circle cx="105" cy="220" r="20" fill="#d9f99d"/><text x="105" y="227" text-anchor="middle" font-size="19" font-weight="700" fill="#365314">1</text><text x="92" y="271" font-size="19" font-weight="700" fill="#0f172a">User context</text><text x="92" y="305" font-size="15" fill="#475569">Farm, activity</text><text x="92" y="329" font-size="15" fill="#475569">and decision</text></g>
+    <g><rect x="250" y="184" width="160" height="174" rx="18" fill="#ffffff"/><circle cx="285" cy="220" r="20" fill="#d9f99d"/><text x="285" y="227" text-anchor="middle" font-size="19" font-weight="700" fill="#365314">2</text><text x="272" y="271" font-size="19" font-weight="700" fill="#0f172a">Evidence</text><text x="272" y="305" font-size="15" fill="#475569">Approved sources</text><text x="272" y="329" font-size="15" fill="#475569">and retrieval</text></g>
+    <g><rect x="430" y="184" width="160" height="174" rx="18" fill="#ffffff"/><circle cx="465" cy="220" r="20" fill="#d9f99d"/><text x="465" y="227" text-anchor="middle" font-size="19" font-weight="700" fill="#365314">3</text><text x="452" y="271" font-size="19" font-weight="700" fill="#0f172a">Draft</text><text x="452" y="305" font-size="15" fill="#475569">Bounded</text><text x="452" y="329" font-size="15" fill="#475569">generation</text></g>
+    <g><rect x="610" y="184" width="160" height="174" rx="18" fill="#ffffff"/><circle cx="645" cy="220" r="20" fill="#d9f99d"/><text x="645" y="227" text-anchor="middle" font-size="19" font-weight="700" fill="#365314">4</text><text x="632" y="271" font-size="19" font-weight="700" fill="#0f172a">Safety rules</text><text x="632" y="305" font-size="15" fill="#475569">Deterministic</text><text x="632" y="329" font-size="15" fill="#475569">blocking</text></g>
+    <g><rect x="790" y="184" width="160" height="174" rx="18" fill="#ffffff"/><circle cx="825" cy="220" r="20" fill="#d9f99d"/><text x="825" y="227" text-anchor="middle" font-size="19" font-weight="700" fill="#365314">5</text><text x="812" y="271" font-size="19" font-weight="700" fill="#0f172a">Review</text><text x="812" y="305" font-size="15" fill="#475569">Agronomist</text><text x="812" y="329" font-size="15" fill="#475569">four-eyes gate</text></g>
+    <g><rect x="970" y="184" width="160" height="174" rx="18" fill="#ffffff"/><circle cx="1005" cy="220" r="20" fill="#d9f99d"/><text x="1005" y="227" text-anchor="middle" font-size="19" font-weight="700" fill="#365314">6</text><text x="992" y="271" font-size="19" font-weight="700" fill="#0f172a">Release</text><text x="992" y="305" font-size="15" fill="#475569">Approved and</text><text x="992" y="329" font-size="15" fill="#475569">traceable</text></g>
+  </g>
+
+  <g stroke="#bef264" stroke-width="3" marker-end="url(#a2)"><path d="M230 271 H246"/><path d="M410 271 H426"/><path d="M590 271 H606"/><path d="M770 271 H786"/><path d="M950 271 H966"/></g>
+
+  <rect x="70" y="418" width="1060" height="112" rx="18" fill="#ffffff" fill-opacity=".10" stroke="#86efac" stroke-opacity=".55"/>
+  <text x="96" y="459" font-family="Inter,Segoe UI,sans-serif" font-size="19" font-weight="700" fill="#ffffff">Release authority remains outside the model</text>
+  <text x="96" y="493" font-family="Inter,Segoe UI,sans-serif" font-size="17" fill="#d1fae5">Grounding, executable rules, role-scoped tools, human review and traceability form one product boundary.</text>
+
+  <rect x="70" y="575" width="700" height="51" rx="13" fill="#fef3c7"/>
+  <text x="94" y="607" font-family="Inter,Segoe UI,sans-serif" font-size="16" fill="#92400e">Public simplification — private control identifiers and configurations omitted</text>
+  <text x="1128" y="614" text-anchor="end" font-family="Inter,Segoe UI,sans-serif" font-size="14" fill="#bbf7d0">© 2026 Chimdinma Kalu</text>
+</svg>
+
